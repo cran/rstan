@@ -9,8 +9,8 @@ knitr::opts_chunk$set(
   )
 
 ## ----example-model, eval=FALSE------------------------------------------------
-#  library(rstan)
-#  fit <- stan_demo("eight_schools", refresh = 0)
+# library(rstan)
+# fit <- stan_demo("eight_schools", refresh = 0)
 
 ## ----fit, echo=FALSE, cache=FALSE, results="hide"-----------------------------
 J <- 8

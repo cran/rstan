@@ -1,9 +1,9 @@
 Package: rstan
 Type: Package
 Title: R Interface to Stan
-Version: 2.32.7
+Version: 2.39.1
 Authors@R: c(person("Jiqiang", "Guo", email = "guojq28@gmail.com", role = "aut"),
-             person("Jonah", "Gabry", email = "jsg2201@columbia.edu", role = "aut"),
+             person("Jonah", "Gabry", email = "jgabry@gmail.com", role = "aut"),
              person("Ben", "Goodrich", email = "benjamin.goodrich@columbia.edu", role = c("cre", "aut")),
              person("Andrew", "Johnson", email = "andrew.johnson@arjohnsonau.com", role = "aut"),
              person("Sebastian", "Weber", email = "sdw.post@waebers.de", role = "aut"),
@@ -36,26 +36,28 @@ NeedsCompilation: yes
 Imports: methods, stats4, inline (>= 0.3.19), gridExtra (>= 2.3), Rcpp
         (>= 1.0.7), RcppParallel (>= 5.1.4), loo (>= 2.4.1), pkgbuild
         (>= 1.2.0), QuickJSR, ggplot2 (>= 3.3.5)
-Depends: R (>= 3.4.0), StanHeaders (>= 2.32.0)
-LinkingTo: Rcpp (>= 1.0.7), RcppEigen (>= 0.3.4.0.0), BH (>= 1.75.0-0),
-        StanHeaders (>= 2.32.0), RcppParallel (>= 5.1.4)
+Depends: R (>= 3.4.0), StanHeaders (>= 2.39.0)
+LinkingTo: Rcpp (>= 1.0.7), RcppEigen (>= 0.3.3.9.3), BH (>= 1.75.0-0),
+        StanHeaders (>= 2.39.0), RcppParallel (>= 5.1.4)
 Suggests: testthat (>= 3.0.4), parallel, KernSmooth, shinystan,
         bayesplot, rmarkdown, rstantools, rstudioapi, Matrix, knitr,
         coda, V8
-URL: https://mc-stan.org/rstan/, https://discourse.mc-stan.org
+URL: https://mc-stan.org/rstan/, https://discourse.mc-stan.org,
+        https://github.com/stan-dev/rstan
 BugReports: https://github.com/stan-dev/rstan/issues/
 VignetteBuilder: knitr
 SystemRequirements: GNU make, pandoc
 Encoding: UTF-8
 RoxygenNote: 7.1.2
 Config/testthat/edition: 3
-Packaged: 2025-03-10 04:53:43 UTC; ben
+Config/build/compilation-database: true
+Packaged: 2026-12-12 15:07:35 UTC; bgoodri
 Author: Jiqiang Guo [aut],
   Jonah Gabry [aut],
   Ben Goodrich [cre, aut],
   Andrew Johnson [aut],
   Sebastian Weber [aut],
-  Hamada S. Badr [aut] (<https://orcid.org/0000-0002-9808-2344>),
+  Hamada S. Badr [aut] (ORCID: <https://orcid.org/0000-0002-9808-2344>),
   Daniel Lee [ctb],
   Krzysztof Sakrejda [ctb],
   Modrak Martin [ctb],
@@ -70,4 +72,4 @@ Author: Jiqiang Guo [aut],
   Bronder Steve [ctb]
 Maintainer: Ben Goodrich <benjamin.goodrich@columbia.edu>
 Repository: CRAN
-Date/Publication: 2025-03-10 08:50:02 UTC
+Date/Publication: 2026-12-13 17:20:02 UTC

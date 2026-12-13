@@ -27,9 +27,10 @@ lookup <- function(FUN, ReturnType = character()) {
   if(is.function(FUN)) FUN <- deparse(substitute(FUN))
   if(!is.character(FUN)) stop("'FUN' must be a character string for a function")
   if(length(FUN) != 1) stop("'FUN' must be of length one")
-  
+
   if(FUN == "nrow") FUN <- "NROW"
   if(FUN == "ncol") FUN <- "NCOL"
+
   keep_cols <- colnames(rosetta) != "RFunction"
   if(exists(FUN)) {
     matches <- as.logical(charmatch(rosetta$RFunction, FUN, nomatch = 0L))

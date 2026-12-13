@@ -13,9 +13,9 @@ model {} // use the fib() function somehow
 try(stan_model(model_code = mc, model_name = "parser_error"), silent = TRUE)
 
 ## -----------------------------------------------------------------------------
-#  stan_model(model_code = mc, model_name = "external", allow_undefined = TRUE,
-#             includes = paste0('\n#include "',
-#                               file.path(getwd(), 'fib.hpp'), '"\n'))
+# stan_model(model_code = mc, model_name = "external", allow_undefined = TRUE,
+#            includes = paste0('\n#include "',
+#                              file.path(getwd(), 'fib.hpp'), '"\n'))
 
 ## ----echo = FALSE, eval = TRUE, comment = NA----------------------------------
 cat(readLines(system.file("include", "src", "stan", "model", "model_header.hpp", 

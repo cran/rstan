@@ -74,7 +74,7 @@ standard_normal_rng()
 ocode <- "
   data {
     int<lower=1> N;
-    real y[N];
+    array[N] real y;
   } 
   parameters {
     real mu;

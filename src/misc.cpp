@@ -49,4 +49,3 @@ SEXP is_Null_NS(SEXP ns) {
   UNPROTECT(2);
   return ans;
 }
-
